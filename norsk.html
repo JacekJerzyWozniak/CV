@@ -11,6 +11,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>curriculum vitae</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/8496f49ada.js" crossorigin="anonymous"></script>
     <style>
         * {
@@ -34,7 +37,7 @@
             background-color: #333;
             width: 40%;
             color: rgb(203 203 203);
-            font-size: 20px;
+            font-size: 22px;
         }
 
         img {
@@ -46,19 +49,17 @@
         }
 
         section {
-            margin: 3vh 5px;
+            text-align: center;
+            margin-top: 26px;
         }
 
         section a {
-            position: relative;
-            top: -3px;
-            left: 1vw;
-        }
-
-        a {
-            color: rgb(203 203 203);
-            text-decoration: none;
             font-size: 16px;
+            text-decoration: none;
+            color: white;
+            margin: 3%;
+            position: relative;
+            top: -4px;
         }
 
         main {
@@ -71,6 +72,38 @@
             float: left;
             height: 95vh;
         }
+
+        h1 {
+            color: rgb(103 80 49);
+            font-size: 50px;
+            text-align: center;
+            margin: 10vh 0 2vh 0;
+        }
+
+        h4,
+        h3,
+        p {
+            color: rgb(103 80 49);
+            margin-left: 42px;
+            margin-bottom: 5vh;
+            font-weight: 300;
+        }
+
+        h3 {
+            text-transform: uppercase;
+            margin-bottom: 1vh;
+        }
+
+        p {
+            color: #234;
+            margin-right: 42px;
+        }
+
+        li {
+            margin-left: 42px;
+            color: #234;
+            list-style-type: none;
+        }
     </style>
 </head>
 
@@ -78,16 +111,38 @@
     <div id="main" class="clearfix">
         <aside>
             <img src="#">
-            <section><i class="fa-regular fa-envelope"></i> <a href="#">jacekjwozniak@gmail.com</a></section>
+            <section><i class="fa-regular fa-envelope"></i> <a
+                    href="mailto:jacekjownziak@gmail.com">jacekjwozniak@gmail.com</a></section>
             <section><i class="fa-solid fa-location-dot"></i><a
-                    href="https://www.google.com/maps/@51.1579291,16.3852364,14.31z/data=!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MTExNy4wIKXMDSoASAFQAw%3D%3D"
-                    target="_blank">Adres###</a>
+                    href="https://www.google.com/maps/place/Hennumveien+25,+3406+Tranby,+Norwegia/@59.818164,10.262674,17z/data=!3m1!4b1!4m6!3m5!1s0x464117e6e00fab9f:0xd8902a674ca907d3!8m2!3d59.818164!4d10.2652489!16s%2Fg%2F11c5nq67kd!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                    target="_blank">Hennumveien 25, 3406 Tranby</a>
             </section>
-            <section><i class="fa-solid fa-phone-flip"></i></section>
-            <section><i class="fa-brands fa-github"></i></section>
-            <section><i class="fa-brands fa-linkedin"></i></section>
+            <section><i class="fa-solid fa-phone-flip"></i><a href="tel:+4792517876"> 0047 92517876 </a></section>
+            <section><i class="fa-brands fa-github"></i><a
+                    href="https://github.com/JacekJerzyWozniak?tab=repositories">mitt GitHub</a>
+            </section>
+            <section><i class="fa-brands fa-linkedin"></i><a href="#">mitt linkEd</a></section>
         </aside>
-        <main></main>
+        <main>
+            <h1>Jacek Wozniak</h1>
+            <h4>praktisk front-end utvikler</h4>
+            <h3>her er min historie:</h3>
+            <p>Jeg har vært selvlært innen web teknologi siden 2025. Jeg ser for tidenetter en praksispalss /
+                opplæringsstilling som frontend-utvikler. Jeg har fullført et webutviklingskurs. Jeg har også flere
+                prosjekter på gang, som jeg inviter deg til å sjekke ut på GitHub+profilen min. Jeg er kjent med
+                teknologier HTML5, CSS3, JavaScript og Git </p>
+            <h3>erfaring:</h3>
+            <p>min yrkeserfaring er ikke relatert til IT-bransjen. Inntil nylig jobbet jeg i transportsektoren. I 2024
+                bestemte jeg meg for å endre karierivei.</p>
+            <h3>ferdigheter:</h3>
+            <p>HTML, CSS, JavaScript, TypeScript, Git, Visual Studio Code</p>
+            <h3>språk:</h3>
+            <ul>
+                <li>norsk - a2</li>
+                <li>engelsk - b2</li>
+                <li>polsk - morsmål</li>
+            </ul>
+        </main>
     </div>
 </body>
 
